@@ -34,7 +34,7 @@ You can click the Preview link to take a look at your changes.
 
 ## 📫 Reach Me At
 ✉️ Email: **abdijabarahmed48@gmail.com**  
-🌐 Portfolio: [abdijabar-ahmed.vercel.app](https://abdijabar-ahmed.pages.dev/)
+🌐 Portfolio: [abdijabar-ahmed.pages.dev](https://abdijabar-ahmed.pages.dev/)
 
 ---
 
