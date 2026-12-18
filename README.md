@@ -91,13 +91,19 @@ For implementation details, architectural decisions, and technical documentation
 
 ## Technology Stack
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=nodejs,nestjs,express,js,ts,react,nextjs,tailwind,postgres,mongodb,redis,prisma,docker,git,github,githubactions,aws](https://skillicons.dev/icons?i=nodejs,nestjs,express,js,ts,react,nextjs,tailwind,postgres,mongodb,redis,prisma,docker,git,github,githubactions,aws)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,js,ts,react,nextjs,tailwind,postgres,mongodb,redis,prisma,docker,git,github,githubactions,aws" />
+</p>
 
 ---
 
 ## GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=amiraidid&show_icons=true&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=amiraidid\&show_icons=true\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=amiraidid&layout=compact&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=amiraidid\&layout=compact\&hide_border=true)" alt="Most Used Languages" /> \</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=amiraidid&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amiraidid&layout=compact&hide_border=true" alt="Most Used Languages" />
+</p>
 
 ---
 
